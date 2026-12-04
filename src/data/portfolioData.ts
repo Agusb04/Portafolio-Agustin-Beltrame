@@ -13,8 +13,8 @@ export const portfolioData: PortfolioData = {
       en: "Computer Engineering Student | Software Developer",
     },
     headline: {
-      es: "Estudiante de Ingeniería Informática en UBA (FIUBA) interesado en desarrollo backend, programación de sistemas y diseño de software.",
-      en: "Computer Engineering student at UBA (FIUBA) interested in backend development, systems programming, and software design.",
+      es: "Estudiante de Ingeniería Informática en FIUBA, con experiencia en desarrollo Full Stack, algoritmos y diseño de software. Interesado en arquitectura de sistemas, APIs y soluciones mantenibles y escalables.",
+      en: "Computer Engineering student at FIUBA with experience in Full Stack development, algorithms and software design. Interested in systems architecture, APIs, and maintainable, scalable solutions.",
     },
     bio: {
       es: "Disfruto resolver problemas complejos, entender cómo funcionan los sistemas por dentro y construir software confiable y mantenible. Me interesa especialmente el desarrollo backend, las estructuras de datos y los algoritmos, y busco diseñar soluciones eficientes y escalables. También estoy explorando el desarrollo asistido por IA y el Desarrollo Guiado por Especificaciones para mejorar mi flujo de trabajo de ingeniería. Me gusta aprender nuevas tecnologías mediante proyectos prácticos y aplicar buenas prácticas de testing, documentación y trabajo en equipo.",
@@ -29,14 +29,16 @@ export const portfolioData: PortfolioData = {
       en: ["Spanish (Native)", "English (B2)", "Portuguese (Basic)"],
     },
     coreTechnologies: [
-      "C++",
+      "Java",
       "Python",
-      "Go",
       "TypeScript",
-      "React",
+      "Go",
+      "SQL",
       "Spring Boot",
+      "Flask",
       "PostgreSQL",
       "Docker",
+      "React",
     ],
   },
   projects: [
@@ -234,8 +236,8 @@ export const portfolioData: PortfolioData = {
       en: "Agustín Beltrame | Software Developer",
     },
     description: {
-      es: "Portafolio de Agustín Beltrame, estudiante de Ingeniería Informática en UBA y desarrollador backend enfocado en programación de sistemas.",
-      en: "Portfolio of Agustín Beltrame, computer engineering student at UBA and backend developer focused on systems programming.",
+      es: "Portafolio de Agustín Beltrame, estudiante de Ingeniería Informática en UBA (FIUBA) con experiencia en desarrollo Full Stack, algoritmos y diseño de software.",
+      en: "Portfolio of Agustín Beltrame, computer engineering student at UBA (FIUBA) with experience in Full Stack development, algorithms and software design.",
     },
     keywords: {
       es: [
@@ -276,10 +278,29 @@ export const portfolioData: PortfolioData = {
       endDate: null,
       status: "in-progress",
       description: {
-        es: "Formación universitaria en ciencias de la computación, sistemas operativos, algoritmos, estructuras de datos y desarrollo de software, con proyectos prácticos que aplican buenas prácticas de ingeniería y trabajo en equipo.",
-        en: "University education in computer science, operating systems, algorithms, data structures and software development, with hands-on projects that apply good engineering practices and teamwork.",
+        es: "Formación universitaria en ciencias de la computación, sistemas operativos, algoritmos, estructuras de datos y desarrollo de software, con proyectos prácticos que aplican buenas prácticas de ingeniería y trabajo en equipo. Promedio: 7.33.",
+        en: "University education in computer science, operating systems, algorithms, data structures and software development, with hands-on projects that apply good engineering practices and teamwork. GPA: 7.33.",
       },
       order: 1,
+    },
+    {
+      id: "fiuba-university-bachelor",
+      institution: {
+        es: "Universidad de Buenos Aires (UBA) — FIUBA",
+        en: "University of Buenos Aires (UBA) — FIUBA",
+      },
+      degree: {
+        es: "Bachillerato Universitario en Ciencias de la Ingeniería",
+        en: "University Bachelor's Degree in Engineering Sciences",
+      },
+      startDate: "2023",
+      endDate: "2026",
+      status: "completed",
+      description: {
+        es: "Título intermedio obtenido durante la carrera de Ingeniería Informática.",
+        en: "Intermediate degree earned during the Computer Engineering program.",
+      },
+      order: 2,
     },
     {
       id: "cambridge-english-b2",
@@ -313,7 +334,7 @@ export const portfolioData: PortfolioData = {
           imageUrl: "/certifications/cambridge-b2.webp",
         },
       ],
-      order: 2,
+      order: 3,
     },
   ],
 };
