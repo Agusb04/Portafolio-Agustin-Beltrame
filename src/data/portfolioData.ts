@@ -208,7 +208,7 @@ export const portfolioData: PortfolioData = {
     {
       id: "linkedin",
       platform: "LinkedIn",
-      url: "https://www.linkedin.com/in/agustin-beltrame-3009063a3/",
+      url: "https://www.linkedin.com/in/agustín-beltrame-3009063a3/",
       label: {
         es: "Conectar con Agustín en LinkedIn",
         en: "Connect with Agustín on LinkedIn",
