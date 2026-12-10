@@ -29,6 +29,8 @@ export const portfolioData: PortfolioData = {
       en: ["Spanish (Native)", "English (B2)", "Portuguese (Basic)"],
     },
     coreTechnologies: [
+      "C++",
+      "Rust",
       "Java",
       "Python",
       "TypeScript",
@@ -297,8 +299,8 @@ export const portfolioData: PortfolioData = {
       endDate: "2026",
       status: "completed",
       description: {
-        es: "Título intermedio obtenido durante la carrera de Ingeniería Informática.",
-        en: "Intermediate degree earned during the Computer Engineering program.",
+        es: "Título intermedio obtenido durante la carrera de Ingeniería Informática. Promedio: 7.50.",
+        en: "Intermediate degree earned during the Computer Engineering program. GPA: 7.50.",
       },
       order: 2,
     },
@@ -335,6 +337,74 @@ export const portfolioData: PortfolioData = {
         },
       ],
       order: 3,
+    },
+    {
+      id: "aprende-rust",
+      institution: {
+        es: "midudev — Aprende Rust",
+        en: "midudev — Aprende Rust",
+      },
+      degree: {
+        es: "Aprende Rust",
+        en: "Aprende Rust",
+      },
+      startDate: "2026",
+      endDate: "2026",
+      status: "completed",
+      description: {
+        es: "Curso completo de Rust: ownership, tipos propios, manejo de errores con Result, genéricos, traits, lifetimes, concurrencia y testing. 26 lecciones, 95 ejercicios y 7 exámenes.",
+        en: "Complete Rust course: ownership, custom types, error handling with Result, generics, traits, lifetimes, concurrency and testing. 26 lessons, 95 exercises and 7 exams.",
+      },
+      certifications: [
+        {
+          id: "aprende-rust-certificate",
+          name: {
+            es: "Aprende Rust",
+            en: "Aprende Rust",
+          },
+          issuer: {
+            es: "midudev",
+            en: "midudev",
+          },
+          date: "2026",
+          imageUrl: "/certifications/aprende-rust.webp",
+        },
+      ],
+      order: 4,
+    },
+    {
+      id: "aprende-sql",
+      institution: {
+        es: "midudev — Aprende SQL",
+        en: "midudev — Aprende SQL",
+      },
+      degree: {
+        es: "Aprende SQL",
+        en: "Aprende SQL",
+      },
+      startDate: "2026",
+      endDate: "2026",
+      status: "completed",
+      description: {
+        es: "Curso completo de SQL: consultas y filtros, joins, agregación, manipulación de datos, diseño de tablas, subconsultas, CTEs, funciones de ventana y transacciones. 29 lecciones, 112 ejercicios y 7 exámenes.",
+        en: "Complete SQL course: queries and filters, joins, aggregation, data manipulation, table design, subqueries, CTEs, window functions and transactions. 29 lessons, 112 exercises and 7 exams.",
+      },
+      certifications: [
+        {
+          id: "aprende-sql-certificate",
+          name: {
+            es: "Aprende SQL",
+            en: "Aprende SQL",
+          },
+          issuer: {
+            es: "midudev",
+            en: "midudev",
+          },
+          date: "2026",
+          imageUrl: "/certifications/aprende-sql.webp",
+        },
+      ],
+      order: 5,
     },
   ],
 };

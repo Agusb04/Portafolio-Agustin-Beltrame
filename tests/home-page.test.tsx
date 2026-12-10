@@ -53,4 +53,15 @@ describe("Home page contact channels", () => {
       screen.getByText("Ingeniería Informática"),
     ).toBeInTheDocument();
   });
+
+  it("lists the Rust and SQL certificates in the education section", () => {
+    renderHome();
+
+    expect(
+      screen.getByRole("heading", { level: 3, name: "Aprende Rust" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 3, name: "Aprende SQL" }),
+    ).toBeInTheDocument();
+  });
 });
