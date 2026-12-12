@@ -156,4 +156,10 @@ describe("ProjectCard", () => {
       screen.queryByText("Repositorio del Frontend"),
     ).not.toBeInTheDocument();
   });
+
+  it("does not push the action links to the bottom of the card", () => {
+    const { container } = renderCard();
+
+    expect(container.querySelector(".mt-auto")).toBeNull();
+  });
 });
