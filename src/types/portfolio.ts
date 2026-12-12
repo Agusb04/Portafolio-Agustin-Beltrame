@@ -21,7 +21,7 @@ export interface Profile {
   bio: Localized<string>;
   location: string;
   avatarUrl: string;
-  cvUrl: string;
+  cvUrl: Localized<string>;
   availableForWork: boolean;
   languages?: Localized<string[]>;
   coreTechnologies?: string[];

@@ -20,7 +20,10 @@ const profile: Profile = {
   },
   location: "Buenos Aires, Argentina",
   avatarUrl: "/avatar.webp",
-  cvUrl: "/cv.pdf",
+  cvUrl: {
+    es: "/cv.pdf",
+    en: "/cv_en.pdf",
+  },
   availableForWork: true,
   languages: {
     es: ["Español (Nativo)", "Inglés (B2)"],
@@ -48,21 +51,33 @@ describe("HeroSection", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders role, headline and availability badge", () => {
+  it("renders role and headline and does not render the availability badge", () => {
     renderHero();
     expect(screen.getByText(profile.role.es)).toBeInTheDocument();
     expect(screen.getByText(profile.headline.es)).toBeInTheDocument();
-    expect(screen.getByText("Disponible para trabajar")).toBeInTheDocument();
+    expect(
+      screen.queryByText("Disponible para trabajar"),
+    ).not.toBeInTheDocument();
   });
 
-  it("links the CV call to action to profile.cvUrl in a new secure tab", () => {
+  it("links the CV call to action to the Spanish CV (default locale) in a new secure tab", () => {
     renderHero();
     const cvLink = screen.getByRole("link", {
       name: new RegExp(`Download ${profile.name}'s resume as PDF`, "i"),
     });
-    expect(cvLink).toHaveAttribute("href", profile.cvUrl);
+    expect(cvLink).toHaveAttribute("href", profile.cvUrl.es);
     expect(cvLink).toHaveAttribute("target", "_blank");
     expect(cvLink).toHaveAttribute("rel", "noopener noreferrer");
+  });
+
+  it("links the CV call to action to the English CV when the locale is en", () => {
+    window.localStorage.setItem("portfolio-language", "en");
+    renderHero();
+    const cvLink = screen.getByRole("link", {
+      name: new RegExp(`Download ${profile.name}'s resume as PDF`, "i"),
+    });
+    expect(cvLink).toHaveAttribute("href", profile.cvUrl.en);
+    window.localStorage.removeItem("portfolio-language");
   });
 
   it("links the contact call to action to the #contact section", () => {
@@ -95,8 +110,8 @@ describe("HeroSection", () => {
     ).not.toBeInTheDocument();
   });
 
-  it("hides the availability badge when the developer is unavailable", () => {
-    renderHero({ profile: { ...profile, availableForWork: false } });
+  it("does not render the availability badge", () => {
+    renderHero();
     expect(
       screen.queryByText("Disponible para trabajar"),
     ).not.toBeInTheDocument();

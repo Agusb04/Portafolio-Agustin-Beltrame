@@ -22,7 +22,10 @@ export const portfolioData: PortfolioData = {
     },
     location: "Buenos Aires, Argentina",
     avatarUrl: "/avatar.webp",
-    cvUrl: "/cv.pdf",
+    cvUrl: {
+      es: "/cv.pdf",
+      en: "/cv_en.pdf",
+    },
     availableForWork: true,
     languages: {
       es: ["Español (Nativo)", "Inglés (B2)", "Portugués (Básico)"],

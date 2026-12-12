@@ -22,7 +22,6 @@ export function HeroSection({ profile }: HeroSectionProps) {
     location,
     avatarUrl,
     cvUrl,
-    availableForWork,
     languages,
     coreTechnologies,
   } = profile;
@@ -35,16 +34,6 @@ export function HeroSection({ profile }: HeroSectionProps) {
       className="mx-auto flex min-h-[calc(100svh-6rem)] max-w-6xl scroll-mt-24 flex-col justify-center gap-10 px-4 py-16 sm:min-h-[calc(100svh-4rem)] sm:py-24 md:flex-row md:items-center md:justify-between"
     >
       <div className="flex flex-col gap-5">
-        {availableForWork && (
-          <p className="inline-flex w-fit items-center gap-2 rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
-            <span
-              aria-hidden="true"
-              className="h-2 w-2 rounded-full bg-green-500 motion-safe:animate-pulse"
-            />
-            {t.hero.availableForWork}
-          </p>
-        )}
-
         <h1 className="text-4xl font-bold tracking-tight break-words sm:text-5xl">
           {name}
           <span className="mt-2 block text-lg font-semibold text-primary break-words sm:text-xl">
@@ -89,7 +78,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
         <div className="flex flex-wrap items-center gap-3">
           <a
-            href={asset(cvUrl)}
+            href={asset(cvUrl[locale])}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Download ${name}'s resume as PDF`}
