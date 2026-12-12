@@ -84,6 +84,16 @@ export const portfolioData: PortfolioData = {
         "CI/CD",
       ],
       repoUrl: "https://github.com/Agusb04/Stardew-valley",
+      extraLinks: [
+        {
+          label: {
+            es: "Ver el video",
+            en: "Watch the video",
+          },
+          url: "https://raw.githubusercontent.com/Agusb04/Stardew-valley/main/docs/video_trailer.mp4",
+          icon: "ExternalLink",
+        },
+      ],
       featured: true,
       order: 1,
     },
