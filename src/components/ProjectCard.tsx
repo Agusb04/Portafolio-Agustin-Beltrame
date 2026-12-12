@@ -56,7 +56,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         ))}
       </ul>
 
-      <div className="mt-auto flex flex-wrap gap-3 pt-6">
+      <div className="flex flex-wrap gap-3 pt-6">
         {hasDemo && (
           <a
             href={demoUrl}
