@@ -45,6 +45,49 @@ export const portfolioData: PortfolioData = {
   },
   projects: [
     {
+      id: "stardew-valley",
+      title: {
+        es: "Stardew Valley — Juego Multijugador Cliente-Servidor",
+        en: "Stardew Valley — Multiplayer Client-Server Game",
+      },
+      description: {
+        es: "Juego de granja y aventura multijugador inspirado en Stardew Valley, en C++20, con una arquitectura cliente-servidor autoritativa: un servidor de partida sin interfaz, un cliente gráfico con Qt y SDL2 y un editor de mundos propio.",
+        en: "A multiplayer farming and adventure game inspired by Stardew Valley, in C++20, with an authoritative client-server architecture: a headless game server, a Qt + SDL2 graphical client and a custom world editor.",
+      },
+      keyFeatures: {
+        es: [
+          "Arquitectura cliente-servidor autoritativa con protocolo binario propio sobre TCP",
+          "Cliente gráfico con Qt para la interfaz y SDL2 para el render, más un editor de mundos",
+          "Servidor multihilo con game loop de tick fijo y snapshots periódicos a los clientes",
+          "41 tests automatizados con GoogleTest y CI en GitHub Actions (formato, cppcheck, cpplint, build y tests)",
+          "Mapas y partidas guardadas en TOML, validados al cargar",
+          "Documentación completa: manual de usuario, documentación técnica y manual de proyecto",
+        ],
+        en: [
+          "Authoritative client-server architecture with a custom binary protocol over TCP",
+          "Qt-based UI and SDL2-rendered graphics, plus a custom world editor",
+          "Multithreaded server with a fixed-tick game loop and periodic snapshots to clients",
+          "41 automated tests with GoogleTest and a GitHub Actions CI pipeline (format, cppcheck, cpplint, build and tests)",
+          "World maps and save files in TOML, validated at load time",
+          "Complete documentation: user manual, technical documentation and project manual",
+        ],
+      },
+      tags: [
+        "C++20",
+        "Client-Server",
+        "Qt",
+        "SDL2",
+        "Multithreading",
+        "Networking",
+        "CMake",
+        "GoogleTest",
+        "CI/CD",
+      ],
+      repoUrl: "https://github.com/Agusb04/Stardew-valley",
+      featured: true,
+      order: 1,
+    },
+    {
       id: "pedilo-despues",
       title: {
         es: "Pedilo-Después — Plataforma de Delivery",
@@ -71,7 +114,7 @@ export const portfolioData: PortfolioData = {
       tags: ["Full Stack", "REST API", "Mobile", "MySQL"],
       repoUrl: "https://github.com/Agusb04/Pedilo-Despues",
       featured: true,
-      order: 1,
+      order: 2,
     },
     {
       id: "algueiza-flight-system",
@@ -98,7 +141,7 @@ export const portfolioData: PortfolioData = {
       tags: ["Go", "Algorithms", "Data Structures"],
       repoUrl: "https://github.com/Agusb04/Algueiza-Flight-System",
       featured: true,
-      order: 2,
+      order: 3,
     },
     {
       id: "flycombi",
@@ -125,7 +168,7 @@ export const portfolioData: PortfolioData = {
       tags: ["Python", "Graphs", "Shortest Path", "KML"],
       repoUrl: "https://github.com/Agusb04/FlyCombi",
       featured: true,
-      order: 3,
+      order: 4,
     },
     {
       id: "yet-another-battle-city",
@@ -154,7 +197,7 @@ export const portfolioData: PortfolioData = {
       tags: ["Java", "OOP", "MVC", "Testing", "Game Development"],
       repoUrl: "https://github.com/Agusb04/Yet-Another-Battle-City",
       featured: true,
-      order: 4,
+      order: 5,
     },
     {
       id: "psa-marketing-campaigns",
@@ -193,7 +236,7 @@ export const portfolioData: PortfolioData = {
         },
       ],
       featured: true,
-      order: 5,
+      order: 6,
     },
   ],
   socialLinks: [
